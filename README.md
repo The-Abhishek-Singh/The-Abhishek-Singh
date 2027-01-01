@@ -25,7 +25,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=abhishek249494&label=🧭+Sailors+Who+Visited++&color=8B0000&style=flat" alt="abhishek249494" />
 
-> *"Not all treasure is silver and gold, mate."* — Captain Jack Sparrow 🏴‍☠️
+> *"Not all treasure is silver and gold, mate."* -- Captain Jack Sparrow 🏴‍☠️
 
 - 🔭 I’m currently working on **getnook.me** & building open-source systems
 - 💬 Ask me about **JavaScript, Next.js, Python, C++**
